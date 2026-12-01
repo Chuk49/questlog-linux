@@ -24,7 +24,7 @@ Made with the Questlog team's knowledge. Not an official Questlog product, and i
 
 **Needs:** Steam as a normal package (not Flatpak), systemd, sudo, curl, openssl, python3 and libpcap. The ready-made programs need glibc 2.34 or newer. Optional: PySide6 (tray icon), 7-Zip (update check), xdotool, notify-send.
 
-**Tested on:** Fedora 44, KDE Plasma 6.7 (Wayland), Proton 11, Questlog 0.1.48; Arch Linux (Omarchy), Hyprland 0.56 (Wayland), NVIDIA, Proton Experimental (11), Questlog 0.1.56. Other distributions and desktops are untested.
+**Tested on:** Fedora 44, KDE Plasma 6.7 (Wayland), Proton 11, Questlog 0.1.48; Arch Linux (Omarchy), Hyprland 0.56 (Wayland), NVIDIA, Proton Experimental (11) and GE-Proton11-12, Questlog 0.1.58. Other distributions and desktops are untested.
 
 ## Use
 

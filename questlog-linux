@@ -123,7 +123,9 @@ inside() {
             unset IFS
         fi
         [ -n "$WINE" ] || { echo "wine not found in the game container" >&2; exit 127; }
-        export WINEDLLOVERRIDES="${WINEDLLOVERRIDES:+$WINEDLLOVERRIDES;}powershell.exe=d"
+        # wpcap=n: Wine builds that ship their own builtin wpcap.dll (GE-Proton, unlike Valve
+        # Proton) would load it instead of our capture bridge, and Questlog would see no traffic.
+        export WINEDLLOVERRIDES="${WINEDLLOVERRIDES:+$WINEDLLOVERRIDES;}powershell.exe=d;wpcap=n"
         export WINEDEBUG=-all
         export QL_BRIDGE_LOG="$1" QL_WINDOW_GUARD="$2"
         unset WINELOADERNOEXEC
